@@ -349,7 +349,6 @@ module tb_spi_system;
     
 endmodule
 ```
-
 ---
 
 ## Configuration Parameters
